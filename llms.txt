@@ -1,0 +1,19 @@
+# stable-course-deadline-ab-java
+
+> A JDK-only Spring-style Java example for stable course A/B assignments and educator deadlines.
+
+## What this repository proves
+
+User outcome: Stable learner bucketing produces a concrete course deadline and educator report.
+Use case: edtech-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Authorization: Bearer `
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/EdtechAbServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
